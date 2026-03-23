@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+conda-env/
+.envrc
+
+# OS
+.DS_Store
